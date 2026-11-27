@@ -16,7 +16,9 @@ Groupe FI2C : Ariles Dadi, Leo Vang, Kajan Arulnathan, Idriss Haroussi, Enock (E
 
 ## Mon rôle
 
-Collecte, traitement, filtrage, structuration et visualisation des données (pandas, Matplotlib, Plotly). Le reste de l'application est un travail d'équipe.
+Collecte, traitement, filtrage, structuration et visualisation des données (Python, pandas, Plotly). Le reste de l'application est un travail d'équipe.
+
+La base utilisée par le projet comptait plus de 17 millions de mesures sur environ 200 000 points géographiques.
 
 ## Fonctionnalités
 
@@ -77,7 +79,12 @@ Prises sur une version de développement, qui peut différer légèrement du cod
 
 ## Limites connues
 
-Projet pédagogique, à ne pas déployer tel quel : les mots de passe sont enregistrés sans hachage, il n'y a pas de protection CSRF et `run.py` active le mode debug.
+Projet pédagogique, non destiné à un déploiement en l'état :
+
+- les mots de passe sont enregistrés sans hachage ;
+- les formulaires n'ont pas de protection CSRF ;
+- `run.py` active le mode debug ;
+- les mesures ne sont pas fournies.
 
 ## Droits
 
