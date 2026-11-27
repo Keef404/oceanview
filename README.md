@@ -16,7 +16,7 @@ Groupe FI2C : Ariles Dadi, Leo Vang, Kajan Arulnathan, Idriss Haroussi, Enock (E
 
 ## Mon rôle
 
-Collecte, traitement, filtrage, structuration et visualisation des données (Python, pandas, Plotly). Le reste de l'application est un travail d'équipe.
+J'ai tenu un rôle important et j'ai été très sollicité sur ce projet : collecte, traitement, filtrage, structuration et visualisation des données (Python, pandas, Plotly). L'application est un travail d'équipe.
 
 La base utilisée par le projet comptait plus de 17 millions de mesures sur environ 200 000 points géographiques.
 
