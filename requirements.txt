@@ -1,0 +1,7 @@
+Flask
+Flask-Caching
+Flask-Login
+mysql-connector-python
+# archive/
+copernicusmarine
+pandas
